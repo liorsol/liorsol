@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-labelledby="title">
+<title id="title">Lior Solomon: Senior Infrastructure &amp; DevOps Engineer, Full-Stack Developer, AI-assisted infrastructure</title>
+<defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#232a35"/></pattern>
+  <linearGradient id="fg"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff"/></linearGradient>
+  <mask id="fade"><rect x="600" width="600" height="310" fill="url(#fg)"/></mask>
+</defs>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .name{font-size:58px;font-weight:800;letter-spacing:-1.5px}
+  .roletext{font-size:23px;font-weight:600}
+  .stack,.lbl{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .stack{font-size:16px}
+  .lbl{font-size:13px;fill:#98a0b0;animation:fadein .6s ease backwards}
+  .role{opacity:0;animation:role 9.600000000000001s infinite} .r0{opacity:1}
+  .r0{animation-delay:0.0s}
+  .r1{animation-delay:3.2s}
+  .r2{animation-delay:6.4s}
+  @keyframes role{0%{opacity:0;transform:translateY(8px)}4%,29%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateY(-8px)}}
+  .seg{transform-box:fill-box;transform-origin:left;animation:grow .7s cubic-bezier(.2,.7,.2,1) backwards}
+  @keyframes grow{from{transform:scaleX(0)}}
+  @keyframes fadein{from{opacity:0}}
+  .next{stroke-dasharray:4 6;animation:march 1s linear infinite,fadein .6s 1.9s ease backwards}
+  @keyframes march{to{stroke-dashoffset:-10}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s 2s ease-out infinite;opacity:0}
+  @keyframes ping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+  .dot{animation:twinkle 3s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:.95}}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important}
+  }
+</style>
+<rect width="1200" height="310" rx="18" fill="#0d1117"/>
+<rect x="600" width="600" height="310" fill="url(#grid)" mask="url(#fade)"/>
+<rect width="1200" height="310" rx="18" fill="none" stroke="#232a35"/>
+  <circle class="dot" style="animation-delay:0.00s" cx="735" cy="48" r="3.2" fill="#22b585"/>
+  <circle class="dot" style="animation-delay:0.37s" cx="812" cy="96" r="3.2" fill="#4a74f0"/>
+  <circle class="dot" style="animation-delay:0.74s" cx="868" cy="36" r="3.2" fill="#f2793a"/>
+  <circle class="dot" style="animation-delay:1.11s" cx="930" cy="128" r="3.2" fill="#d63a71"/>
+  <circle class="dot" style="animation-delay:1.48s" cx="985" cy="70" r="3.2" fill="#1fb3b8"/>
+  <circle class="dot" style="animation-delay:1.85s" cx="1040" cy="150" r="3.2" fill="#f0b429"/>
+  <circle class="dot" style="animation-delay:2.22s" cx="1092" cy="42" r="3.2" fill="#4a74f0"/>
+  <circle class="dot" style="animation-delay:2.59s" cx="1138" cy="110" r="3.2" fill="#22b585"/>
+  <circle class="dot" style="animation-delay:2.96s" cx="770" cy="170" r="3.2" fill="#d63a71"/>
+  <circle class="dot" style="animation-delay:0.33s" cx="1005" cy="196" r="3.2" fill="#f2793a"/>
+  <circle class="dot" style="animation-delay:0.70s" cx="900" cy="205" r="3.2" fill="#1fb3b8"/>
+  <circle class="dot" style="animation-delay:1.07s" cx="1150" cy="190" r="3.2" fill="#f0b429"/>
+  <circle class="dot" style="animation-delay:1.44s" cx="845" cy="140" r="3.2" fill="#22b585"/>
+  <circle class="dot" style="animation-delay:1.81s" cx="1070" cy="92" r="3.2" fill="#d63a71"/>
+  <text x="58" y="104" class="name" fill="#e6e8ee">Lior Solomon</text>
+  <g class="role r0">
+    <rect x="60" y="141" width="12" height="12" rx="3" fill="#4a74f0"/>
+    <text x="84" y="153" class="roletext" fill="#4a74f0">Senior Infrastructure &amp; DevOps Engineer</text>
+  </g>
+  <g class="role r1">
+    <rect x="60" y="141" width="12" height="12" rx="3" fill="#f0b429"/>
+    <text x="84" y="153" class="roletext" fill="#f0b429">Full-Stack Developer  ·  Node.js · TypeScript · React</text>
+  </g>
+  <g class="role r2">
+    <rect x="60" y="141" width="12" height="12" rx="3" fill="#d63a71"/>
+    <text x="84" y="153" class="roletext" fill="#d63a71">AI-assisted infrastructure  ·  Claude Code · MCP · agents</text>
+  </g>
+  <text x="60" y="200" class="stack" fill="#98a0b0">AWS · EKS/Kubernetes · MongoDB · CI/CD · Node.js · TypeScript</text>
+  <rect class="seg" style="animation-delay:0.30s" x="60.0" y="246" width="483.2" height="8" rx="4" fill="#6b7488"/>
+  <rect class="seg" style="animation-delay:0.65s" x="543.2" y="246" width="125.1" height="8" rx="0" fill="#8891a3"/>
+  <rect class="seg" style="animation-delay:1.00s" x="668.2" y="246" width="171.8" height="8" rx="0" fill="#f0b429"/>
+  <rect class="seg" style="animation-delay:1.35s" x="840.0" y="246" width="240.0" height="8" rx="4" fill="#4a74f0"/>
+  <text class="lbl" style="animation-delay:0.50s" x="60.0" y="278">IBM 2007</text>
+  <text class="lbl" style="animation-delay:0.85s" x="543.2" y="278">FinTier</text>
+  <text class="lbl" style="animation-delay:1.20s" x="668.2" y="278">Optibus · full stack</text>
+  <text class="lbl" style="animation-delay:1.55s" x="840.0" y="278">DevOps 2022 - 2026</text>
+  <line class="next" x1="1088" y1="250" x2="1128" y2="250" stroke="#98a0b0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1136" cy="250" r="5" fill="#22b585" class="next"/>
+  <circle cx="1136" cy="250" r="5" fill="none" stroke="#22b585" stroke-width="2" class="ping"/>
+  <text class="lbl" style="animation-delay:2s" x="1092" y="278">next</text>
+</svg>

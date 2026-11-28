@@ -1,8 +1,9 @@
-# Lior Solomon
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Lior Solomon: Senior Infrastructure & DevOps Engineer, Full-Stack Developer, AI-assisted infrastructure">
+</picture>
 
-**Senior Infrastructure & DevOps Engineer · AI-assisted infrastructure**
-
-AWS · EKS/Kubernetes · MongoDB · CI/CD · Claude Code, MCP, AI agents
+**Senior Infrastructure & DevOps Engineer · Full-Stack Developer · AI-assisted infrastructure**
 
 📍 Israel, open to remote · [LinkedIn](https://www.linkedin.com/in/liorsol) · [lior@liorsolomon.com](mailto:lior@liorsolomon.com)
 
@@ -13,7 +14,7 @@ platform used in 10,000+ cities. I started there as a full-stack developer on th
 complex areas, became the company's MongoDB focal point, and joined the infrastructure team
 managing AWS, CI/CD, cost and incident response.
 
-I'm looking for senior infrastructure, DevOps or platform roles.
+I came to infrastructure from full stack: I've shipped product APIs and real-time backends, and managed the clusters, databases and pipelines they run on. I'm looking for senior infrastructure, DevOps, platform or full-stack roles.
 
 ## ⚡ Highlights
 
@@ -56,7 +57,8 @@ timeline
 - **CI/CD & IaC**: Jenkins (shared libraries, Groovy), GitHub Actions, CircleCI, Pulumi, AWS CDK
 - **Data**: MongoDB / Atlas, PostgreSQL / Aurora, Redis, RabbitMQ
 - **Observability**: Elastic, Sentry, Grafana, Prometheus
-- **Languages**: JavaScript, TypeScript, Node.js, Groovy, Bash, SQL, Python
+- **Full stack**: Node.js, Express, TypeScript, REST/OpenAPI, ShareDB real-time, React/Redux, Ember
+- **Languages**: JavaScript, TypeScript, Groovy, Bash, SQL, Python
 
 ## 🛠️ Side projects
 

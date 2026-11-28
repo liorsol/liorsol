@@ -17,7 +17,7 @@ I'm looking for senior infrastructure, DevOps or platform roles.
 
 ## ⚡ Highlights
 
-| | |
+| Area | What I did |
 |---|---|
 | 🗄️ **Multi-tenancy re-architecture** | ~40,000 per-customer MongoDB collections consolidated into ~100 shared ones, migrated customer by customer with a fast revert path |
 | ⬆️ **Upgrade sweeps** | MongoDB 4.4 → 8.0 · EKS 1.31 → 1.36 on 6+ clusters · Node.js 10 → 20 |
